@@ -32,10 +32,11 @@ test('0.12 包缺少新增模块时不能伪装为完整来源', t => {
 
 test('未知未来版本不沿用旧清单', () => {
   assert.deepEqual(runtimeFilesFor('0.12.0'), RUNTIME_FILES);
+  assert.deepEqual(runtimeFilesFor('0.13.0'), RUNTIME_FILES);
   assert.deepEqual(runtimeFilesFor('0.12.0').slice(14), [
     'lib/task-preparation.mjs', 'lib/project-backup.mjs', 'lib/upgrade-preparation.mjs', 'lib/backup-posix.py',
   ]);
-  for (const version of ['0.13.0', '1.0.0', 'invalid']) {
+  for (const version of ['0.14.0', '1.0.0', 'invalid']) {
     assert.throws(() => runtimeFilesFor(version), { code: 'BUILD_UNSUPPORTED_VERSION' });
   }
 });
