@@ -1,10 +1,10 @@
-# ai-writer 0.12.0
+# ai-writer 0.13.1 隔离候选
 
 面向Codex的中文创作工具，支持小说、剧本、历史散文、散文与一般非虚构。作品保存在本地，支持长篇分卷、跨会话恢复、设定版本、保护修订、意见闭环和草稿导出。
 
 ## 开始使用
 
-本版支持范围为 Windows 和 Linux；macOS 暂不纳入本版支持与验收范围。需要Codex和Node.js 20或更高版本，无须安装npm依赖。解压到新目录，在Codex中打开本目录，先运行：
+本轮仅验证 Windows。需要Codex和Node.js 20或更高版本，无须安装npm依赖。解压到新目录，在Codex中打开本目录，先运行：
 
 ```powershell
 node bin/ai-writer.mjs doctor
@@ -24,7 +24,7 @@ node bin/ai-writer.mjs doctor
 
 ## 版本与更新
 
-本包版本为 0.12.0；[0.11.0](https://github.com/dibyang/ai-writer/releases/tag/v0.11.0) 是此前正式版。资源配置为`apache-2.0-v1`；`build-manifest.json`记录受管内容ID，`RELEASE-MANIFEST.json`记录包内文件哈希。沿用现有状态和受管资源协议，兼容完整0.7–0.11来源。更新已有作品前先备份、比较构建、生成更新计划，保留作者规则与定制；不要覆盖作品目录。根技能和手册可能保留旧版或作者定制，更新后的doctor/help会指向当前包内资源。
+本包仅用于隔离验收，资源配置为`apache-2.0-v1`；`build-manifest.json`记录受管内容ID，`RELEASE-MANIFEST.json`记录包内文件哈希。沿用现有状态和受管资源协议，兼容完整0.7–0.13来源。更新已有作品前先备份、比较构建、生成更新计划，保留作者规则与定制；不要覆盖作品目录。根技能和手册可能保留旧版或作者定制，更新后的doctor/help会指向当前包内资源。
 
 [发行说明](RELEASE_NOTES.md)和[更新记录](CHANGELOG.md)介绍能力与边界。历史正式版v0.8.0保留，历史内部同号候选及0.8.1另有独立内容身份。机械检查不代替实读、真人阅读或作者定稿；导出仍为草稿。
 
@@ -35,3 +35,7 @@ node bin/ai-writer.mjs doctor
 自有部分采用[Apache License 2.0](LICENSE.md)，版权及第三方范围见[NOTICE](NOTICE)和[来源说明](docs/attribution.md)。工具许可与作者作品权利分别处理。
 
 本包包含运行代码、七项技能、内置引擎、手册和回归测试，不包含用户作品、验收作品及本机配置。源码及完整历史验证记录见[项目仓库](https://github.com/dibyang/ai-writer)。
+
+## 长篇升级检查
+
+升级时 doctor、status 和讨论上下文各限 180 秒，帮助检查各限 60 秒。终端每约 15 秒显示当前阶段。重定向时默认关闭，可设置 AI_WRITER_UPGRADE_PROGRESS=1 启用 stderr 提示，设为 0 可关闭。需要解析错误 JSON 时请关闭提示。超时后先核对工具事务和原稿，再决定恢复或重新生成计划。
