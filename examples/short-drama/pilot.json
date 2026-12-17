@@ -1,0 +1,149 @@
+{
+  "format": "short-drama-pilot/example-1",
+  "status": "plan_only",
+  "title": "末班信",
+  "source": {
+    "type": "original_example",
+    "file": "01-directing.md",
+    "unit": "E01",
+    "scene": "S01",
+    "sha256": null
+  },
+  "delivery": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 360,
+    "audioHz": 48000
+  },
+  "budget": {
+    "paid": false,
+    "limit": null
+  },
+  "cast": [
+    {
+      "id": "LH",
+      "look": "LH-work-01",
+      "face": "长椭圆脸，平眉，窄下颌",
+      "costume": "低束黑发，灰蓝工装，米色内领",
+      "voice": "中音，先停半拍再开口",
+      "references": [],
+      "status": "draft"
+    },
+    {
+      "id": "ZH",
+      "look": "ZH-work-01",
+      "face": "宽下颌，短灰发",
+      "costume": "藏蓝外套",
+      "voice": "低音，干脆，门外略闷",
+      "references": [],
+      "status": "draft"
+    }
+  ],
+  "set": {
+    "id": "office-night",
+    "blocking": "全程同轴。画左林禾，画中投口，画右门外周师傅。左侧暖台灯，右侧走廊冷光。",
+    "props": [
+      "蓝信封",
+      "登记簿",
+      "笔",
+      "钥匙"
+    ],
+    "references": []
+  },
+  "shots": [
+    {
+      "id": "E01-S01-01",
+      "range": [
+        0,
+        120
+      ],
+      "looks": [
+        "LH-work-01",
+        "ZH-work-01"
+      ],
+      "first": "中景固定，林禾坐画左，笔帽已对准笔尖，画中投口下台面空，钥匙未动。画右门留缝，周在画外。",
+      "motion": "出站广播尾音渐弱。林禾扣好笔帽，听见门外问话，目光转向右边。她不开口。保留门缝光。",
+      "cues": [
+        {
+          "speaker": "ZH",
+          "mode": "offscreen",
+          "range": [
+            62,
+            102
+          ],
+          "text": "能锁门了吗？"
+        }
+      ],
+      "sound": "广播尾音、笔帽咔哒",
+      "in": "笔未合，投口空，门留缝",
+      "out": "笔已合，投口空，门留缝",
+      "cut": "等问句说完，留出停顿"
+    },
+    {
+      "id": "E01-S01-02",
+      "range": [
+        120,
+        204
+      ],
+      "looks": [],
+      "first": "同侧固定特写，画中投口，台面空，左暖右冷，投口下留足滑落空间。",
+      "motion": "投口轻响。一只蓝信封从投口滑落，封口朝上停稳。无手入画，无可读文字。",
+      "cues": [],
+      "sound": "金属轻响、纸擦木桌",
+      "in": "笔已合，投口空，门留缝",
+      "out": "笔已合，蓝信封在台面封口朝上，门留缝",
+      "cut": "信封完全静止后再切"
+    },
+    {
+      "id": "E01-S01-03",
+      "range": [
+        204,
+        360
+      ],
+      "looks": [
+        "LH-work-01",
+        "ZH-work-01"
+      ],
+      "first": "同轴中近景，林禾画左，右手悬在钥匙前，画中蓝信封封口朝上，右侧门缝可见周的半身轮廓。",
+      "motion": "林禾看一眼信封，转向画右门边说原话。周停步不说话。她不碰钥匙，光缝保持原宽。",
+      "cues": [
+        {
+          "speaker": "LH",
+          "mode": "onscreen",
+          "range": [
+            248,
+            275
+          ],
+          "text": "等一下。"
+        },
+        {
+          "speaker": "LH",
+          "mode": "onscreen",
+          "range": [
+            290,
+            332
+          ],
+          "text": "又来了一封。"
+        }
+      ],
+      "sound": "脚步停住，室内底噪延续",
+      "in": "笔已合，蓝信封在台面封口朝上，门留缝",
+      "out": "信封未开，钥匙未取，周停步",
+      "cut": "留住周停步后的反应"
+    }
+  ],
+  "frameConvention": "全局帧，含起点不含终点。时长为排演估算。",
+  "missing": [
+    "定妆与场景参考",
+    "三张首帧",
+    "试读与声音确认",
+    "执行环境及授权"
+  ],
+  "renders": [],
+  "checks": {
+    "technical": "untested",
+    "performance": "untested",
+    "audience": "untested"
+  }
+}

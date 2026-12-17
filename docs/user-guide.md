@@ -1,5 +1,7 @@
 # ai-writer 使用手册
 
+只需短剧分镜时，明确指定原场、保序要求和本次交付范围。从工具根运行 `node bin/ai-writer.mjs drama example`，在独立作品里运行 `node .writer/tool/bin/ai-writer.mjs drama example`。按输出的 `guide` 找离线手册，`file` 找随包样例。只有授权保存才导出到作品外的新目录。小说、纯剧本按下文继续。
+
 ## 恢复现场，确认下一步
 
 优先用 `node bin/ai-writer.mjs status --project "作品目录" --view task`；在作品目录改用 `node .writer/tool/bin/ai-writer.mjs status --view task`。默认 `status` 仍提供详细诊断，并给出 `task_view_command` 入口。

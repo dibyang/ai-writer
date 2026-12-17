@@ -1,0 +1,308 @@
+{
+  "format": "short-drama-plan/1",
+  "workId": "six-tickets-demo",
+  "title": "六张票",
+  "status": "plan_only",
+  "source": {
+    "type": "original",
+    "unit": "E02",
+    "scene": "S01",
+    "file": null,
+    "sha256": null
+  },
+  "delivery": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 432,
+    "audioHz": 48000
+  },
+  "frameConvention": "本场全局整数帧，含起不含止",
+  "budget": {
+    "paid": false,
+    "limit": null
+  },
+  "renders": [],
+  "checks": {
+    "technical": "untested",
+    "performance": "untested",
+    "audience": "untested"
+  },
+  "scene": {
+    "location": "影院售票窗，夜",
+    "before": "阿遥拿着一叠票，梁叔攥着钥匙准备走",
+    "goal": "阿遥想让父亲赶上最后一场",
+    "obstacle": "梁叔要赶末班车，坚持按到场人数开机",
+    "knowledge": "票背朝上。录音先给出票数条件，梁叔才改口说人数。两人都在场。",
+    "change": "听完第二遍，梁叔按掉提醒，打开门",
+    "after": "门已开，梁叔仍拿着钥匙",
+    "timing": "六镜试排十八秒，未含整集包装",
+    "risks": "核对两次录音中的量词、听者反应和字幕时点。未交代梁叔是否误车。"
+  },
+  "cast": [
+    {
+      "id": "Y",
+      "name": "阿遥",
+      "look": "Y1",
+      "face": "待定",
+      "costume": "帆布包",
+      "voice": "抓住对方刚说过的量词追问",
+      "references": [],
+      "status": "draft"
+    },
+    {
+      "id": "L",
+      "name": "梁叔",
+      "look": "L1",
+      "face": "待定",
+      "costume": "戴有提醒功能的手表",
+      "voice": "录音与本人同声，现场先辩解后压低声音",
+      "references": [],
+      "status": "draft"
+    }
+  ],
+  "set": {
+    "id": "ticket-office",
+    "blocking": "阿遥在画左窗外，梁叔在画右窗内，身后是放映室。窗内暖光落到票角。",
+    "props": [
+      "票",
+      "手机",
+      "钥匙",
+      "手表"
+    ],
+    "references": []
+  },
+  "notes": [
+    "本场独立计帧。此例整集片头另计48帧，片尾另计72帧。",
+    "录音 R 两处均为试排，未提供实际声音。"
+  ],
+  "missing": [
+    "录音原轨与授权",
+    "演员排练",
+    "成片与复审证据"
+  ],
+  "shots": [
+    {
+      "id": "A1",
+      "range": [
+        0,
+        48
+      ],
+      "first": "阿遥停在窗外，票背朝上",
+      "motion": "阿遥拿票抵住售票窗，梁叔侧身看表",
+      "sound": "卷帘声停",
+      "cut": "让视线落到柜台",
+      "visible": [
+        "Y",
+        "L"
+      ],
+      "looks": [
+        "Y1",
+        "L1"
+      ],
+      "props": [
+        "票",
+        "手表"
+      ],
+      "in": "阿遥持票，梁叔握钥匙",
+      "out": "票背朝上，梁叔看表",
+      "dependsOn": [],
+      "cues": []
+    },
+    {
+      "id": "A2",
+      "range": [
+        48,
+        120
+      ],
+      "first": "手机还在阿遥手里",
+      "motion": "阿遥把手机放上柜台，按下播放",
+      "sound": "手机外放录音 R，第一次",
+      "cut": "最后一个字落下后再切",
+      "visible": [
+        "Y",
+        "L"
+      ],
+      "looks": [
+        "Y1",
+        "L1"
+      ],
+      "props": [
+        "手机",
+        "钥匙"
+      ],
+      "in": "票背朝上，梁叔看表",
+      "out": "手机在柜台，梁叔手停在锁边",
+      "dependsOn": [
+        "A1"
+      ],
+      "cues": [
+        {
+          "speaker": "L",
+          "mode": "offscreen",
+          "range": [
+            54,
+            114
+          ],
+          "text": "凑齐六张票，我就放。",
+          "direction": "录音 R。梁叔本人听，手停在锁边"
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "range": [
+        120,
+        216
+      ],
+      "first": "梁叔的手仍靠近门锁",
+      "motion": "阿遥压住票角，梁叔指向门外候着的父亲",
+      "sound": "柜台外风声",
+      "cut": "反驳说完再切手部",
+      "visible": [
+        "Y",
+        "L"
+      ],
+      "looks": [
+        "Y1",
+        "L1"
+      ],
+      "props": [
+        "票",
+        "钥匙"
+      ],
+      "in": "手机在柜台，梁叔手停在锁边",
+      "out": "梁叔指向门外",
+      "dependsOn": [
+        "A2"
+      ],
+      "cues": [
+        {
+          "speaker": "Y",
+          "mode": "onscreen",
+          "range": [
+            123,
+            168
+          ],
+          "text": "您刚说六张，怎么不放？",
+          "direction": "指票角，不解释票从哪来"
+        },
+        {
+          "speaker": "L",
+          "mode": "onscreen",
+          "range": [
+            171,
+            210
+          ],
+          "text": "我说的是六个人。",
+          "direction": "把重音落在‘人’"
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "range": [
+        216,
+        264
+      ],
+      "first": "手机停在柜台中央",
+      "motion": "梁叔把手机推回去",
+      "sound": "手机壳擦过台面",
+      "cut": "留出阿遥伸手的时间",
+      "visible": [
+        "L"
+      ],
+      "looks": [
+        "L1"
+      ],
+      "props": [
+        "手机"
+      ],
+      "in": "梁叔指向门外",
+      "out": "手机推回阿遥一侧",
+      "dependsOn": [
+        "A3"
+      ],
+      "cues": [
+        {
+          "speaker": "L",
+          "mode": "onscreen",
+          "range": [
+            222,
+            246
+          ],
+          "text": "再放一遍。",
+          "direction": "收回手，等她按键"
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "range": [
+        264,
+        360
+      ],
+      "first": "阿遥的手指悬在播放键上",
+      "motion": "阿遥再次按键，梁叔听完才看表",
+      "sound": "手机外放同一录音 R，第二次",
+      "cut": "等他移开目光",
+      "visible": [
+        "Y",
+        "L"
+      ],
+      "looks": [
+        "Y1",
+        "L1"
+      ],
+      "props": [
+        "手机",
+        "手表"
+      ],
+      "in": "手机推回阿遥一侧",
+      "out": "录音结束，梁叔低头看表",
+      "dependsOn": [
+        "A2",
+        "A4"
+      ],
+      "cues": [
+        {
+          "speaker": "L",
+          "mode": "offscreen",
+          "range": [
+            270,
+            330
+          ],
+          "text": "凑齐六张票，我就放。",
+          "direction": "录音 R 重播，画内梁叔听，不对口型"
+        }
+      ]
+    },
+    {
+      "id": "A6",
+      "range": [
+        360,
+        432
+      ],
+      "first": "梁叔低头看表",
+      "motion": "末班车提醒亮起，梁叔按掉提醒，转身开门",
+      "sound": "提醒响了一声，钥匙转动",
+      "cut": "停在门开，保留去留代价",
+      "visible": [
+        "L"
+      ],
+      "looks": [
+        "L1"
+      ],
+      "props": [
+        "手表",
+        "钥匙"
+      ],
+      "in": "录音结束，梁叔低头看表",
+      "out": "门已开，钥匙仍在梁叔手里",
+      "dependsOn": [
+        "A5"
+      ],
+      "cues": []
+    }
+  ]
+}

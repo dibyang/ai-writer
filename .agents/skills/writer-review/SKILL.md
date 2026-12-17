@@ -18,6 +18,10 @@ description: 审查小说、剧本、历史散文和非虚构的结构、语言�
 - history：分别检查史料、自然表达、易懂、人物亲近、叙述声音、散文性与跨章基调。按 writer-history 的事实边界核对引用；不凭未核网页摘要判史实。
 - essay：按作者的结构与声音目标，检查事实、观点、经验之间的边界及表达、节奏、论证。不能用小说追读门槛否定散文。
 
+只在短剧配音改版、剪辑交接或整集复审时，按需读[剪辑与复审核对单](../writer-screenplay/references/episode-review.md)。分别写原场要求、待审版实际依据和无法确认项。不凭文字计划判定实测通过。
+
+收到离线计划时用 `drama check` 或 `drama resume` 只读定位。必要时对照同场前版的删镜、原话和包装说明。只审不执行 `repair` 或 `export`，不把重播计划当作已听见的第二次声音。
+
 自然表达审查同时读[具体表达与漏检复核](references/concrete-language-review.md)，核对含混压缩、对象缺失和概括式对白，并做漏检与误伤复核；不把用户点名句笼统归为偏好，也不按抽象词命中判错。
 
 小说发布判断任务再读 publication-gate、final-publication-review；逐句校对任务读 proofreading-language-quality。常规全稿自检完整连读并记录覆盖，不自动引入发布评分。商业追读目标再读 page-turner、readability-accessibility，情绪杀伤力任务再读 knife-emotional-impact。只加载当前任务需要的模块，不把整套规则全塞进上下文。
